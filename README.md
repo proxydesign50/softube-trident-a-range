@@ -66,3 +66,4 @@ Yes, it installs in the standard plugin formats your DAW supports.
 Softube and Trident A Range are trademarks of their respective owners. This page is an unofficial reference for the Windows plugin and is not affiliated with Softube.
 
 <!-- m:b291888609 -->
+
